@@ -53,6 +53,7 @@ Built and owned by Jeremy Panasuk, New Auburn, Wisconsin (jpanasuk@gmail.com). P
 - /what-size-welder-for-farm-repair.html — 130–150 A light farm repair, 200–250 A heavy
 - /what-size-welder-for-120v-outlet.html — 90 A at 20% or 115 A at 20% on a 120 V outlet
 - /what-size-welder-for-beginner-home-garage.html — 25–140 A or 30–230 A for a beginner home garage
+- /mig-vs-tig-for-rock-sliders.html — 0.120 in wall slider tube: about 120 A TIG by the 1 A per 0.001 in rule, 100–120 A MIG on 0.035 in wire; ESAB tradeoffs
 
 ## Data
 - [Stick electrode amperage data by rod size (maker data sheets)](https://welding-calculator.com/stick-electrode-amperage-data.html): 15 sourced rows: stick electrode amperage by rod and diameter, each linked to the published source, with a CSV download and citation.

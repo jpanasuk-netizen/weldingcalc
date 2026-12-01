@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MIG vs TIG for Rock Sliders: 0.120 Wall Tube Settings</title>
+<meta name="description" content="MIG or TIG for rock sliders? Amp starting points for 0.120-inch wall tube, what ESAB says about tube welding, and a quick wall-thickness check.">
+<link rel="canonical" href="https://welding-calculator.com/mig-vs-tig-for-rock-sliders.html">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="shortcut icon" href="assets/favicon.ico">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://welding-calculator.com/mig-vs-tig-for-rock-sliders.html">
+<meta property="og:title" content="MIG vs TIG for Rock Sliders: 0.120 Wall Tube Settings">
+<meta property="og:description" content="MIG or TIG for rock sliders? Amp starting points for 0.120-inch wall tube, what ESAB says about tube welding, and a quick wall-thickness check.">
+<meta property="og:image" content="https://welding-calculator.com/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="MIG vs TIG for Rock Sliders: 0.120 Wall Tube Settings">
+<meta name="twitter:description" content="MIG or TIG for rock sliders? Amp starting points for 0.120-inch wall tube, what ESAB says about tube welding, and a quick wall-thickness check.">
+<meta name="twitter:image" content="https://welding-calculator.com/assets/og-image.png">
+<link rel="stylesheet" href="assets/styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "MIG vs TIG for Rock Sliders",
+  "description": "MIG or TIG for rock sliders? Amp starting points for 0.120-inch wall tube, what ESAB says about tube welding, and a quick wall-thickness check.",
+  "url": "https://welding-calculator.com/mig-vs-tig-for-rock-sliders.html",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://welding-calculator.com/mig-vs-tig-for-rock-sliders.html"
+  },
+  "author": {
+    "@type": "Person",
+    "name": "Jeremy Panasuk",
+    "url": "https://welding-calculator.com/about.html"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "WeldingCalc",
+    "url": "https://welding-calculator.com/"
+  },
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://welding-calculator.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "MIG vs TIG for rock sliders",
+      "item": "https://welding-calculator.com/mig-vs-tig-for-rock-sliders.html"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-head">
+  <a class="brand" href="/">WeldingCalc</a>
+  <nav aria-label="Site">
+    <a href="/#calc">Calculator</a>
+    <a href="quarter-inch-steel.html">1/4&quot; steel welder</a>
+    <a href="mig-or-tig-sheet-metal.html">Sheet metal: MIG vs TIG</a>
+    <a href="best-beginner-welder.html">Beginner welder size</a>
+  </nav>
+</header>
+<main>
+<h1>MIG vs TIG for Rock Sliders</h1>
+<p class="small">Built by <a href="/about.html">Jeremy Panasuk</a>. Published December 1, 2026.</p>
+<div class="answer-box"><strong>Quick answer:</strong> MIG vs TIG for rock sliders: <a href="https://www.roundforge.com/articles/rock-sliders-and-rocker-guards/">Roundforge</a> says most use 0.120-inch-wall round tube, and <a href="https://esab.com/us/nam_en/esab-university/articles/tig-vs-mig-welding-in-pipe-and-tube-ami/">ESAB</a> says TIG suits thin-wall tube while MIG is faster. At 1/8 inch, our MIG chart starts at 100 to 120 A; the one-amp-per-0.001-inch TIG rule gives about 120 A for 0.120 inch (derived). Check your tube wall first.</div>
+<p class="small">Derived: 0.120 × 1,000 = 120 A. The MIG window is the 1/8" (0.125") row of our <a href="mig-wire-speed-chart.html">MIG wire speed chart</a>: 0.035" wire, 190–230 ipm, 18–19 V, about 100–120 A. Both of our charts cite Miller and Lincoln tables.</p>
+
+<h2>Slider tube checker</h2>
+<p>Enter the tube wall thickness in inches. The checker prints the TIG starting amps from the site's 1-amp-per-0.001-inch rule (which our TIG page gives for steel in the 0.030" to 0.125" range) and the nearest row of our MIG chart. It does not pick a process for you.</p>
+<div class="card">
+<div class="field"><label for="rsW">Tube wall (inches)</label><input id="rsW" type="number" min="0.01" step="0.001" value="0.120"></div>
+<div class="ans" id="rsO" aria-live="polite"></div>
+</div>
+<script>
+(function () {
+  var MIG = [
+    {t: 0.023, n: "24 ga (0.023\")", w: "0.023\"", ipm: "90–120", v: "13–14.5", a: "30–45"},
+    {t: 0.045, n: "18 ga (0.045\")", w: "0.023\"", ipm: "150–200", v: "14.5–15.5", a: "55–70"},
+    {t: 0.062, n: "16 ga (0.062\")", w: "0.030\"", ipm: "190–240", v: "15.5–17", a: "70–90"},
+    {t: 0.125, n: "1/8\" (0.125\")", w: "0.035\"", ipm: "190–230", v: "18–19", a: "100–120"},
+    {t: 0.187, n: "3/16\" (0.187\")", w: "0.035\"", ipm: "260–320", v: "19.5–21", a: "130–160"},
+    {t: 0.250, n: "1/4\" (0.250\")", w: "0.045\"", ipm: "220–280", v: "21–23", a: "160–200"}
+  ];
+  var el = document.getElementById("rsW"), out = document.getElementById("rsO");
+  function u() {
+    var t = parseFloat(el.value);
+    if (!(t > 0)) { out.innerHTML = "<p>Enter the wall thickness in inches, e.g. 0.120.</p>"; return; }
+    var s = "";
+    if (t >= 0.030 && t <= 0.125) {
+      s += "<p><strong>TIG start:</strong> about " + Math.round(t * 1000) + " A (" + t + " × 1,000, derived from the 1-amp-per-0.001-inch rule). The foot pedal does the rest.</p>";
+    } else {
+      s += "<p><strong>TIG:</strong> " + t + "\" is outside the 0.030\" to 0.125\" range where our TIG page applies the 1-amp-per-0.001-inch rule. Use the published rows on the <a href=\"tig-amps-thickness.html\">TIG amps by thickness chart</a>.</p>";
+    }
+    var best = MIG[0];
+    MIG.forEach(function (r) { if (Math.abs(r.t - t) < Math.abs(best.t - t)) best = r; });
+    s += "<p><strong>MIG, nearest chart row " + best.n + ":</strong> " + best.w + " wire, " + best.ipm + " ipm, " + best.v + " V, about " + best.a + " A (ER70S-6, 75/25 gas).</p>";
+    if (t > 0.125) s += "<p class=\"small\">Over 0.125\": this is thicker than the usual 0.120\" slider wall Roundforge describes, and outside the TIG rule's range.</p>";
+    s += "<p class=\"small\">ESAB: TIG is “preferred for welding thin-wall pipes or tubes to avoid issues like burn-through or distortion”; MIG is “faster and more efficient.”</p>";
+    out.innerHTML = s;
+  }
+  el.addEventListener("input", u); u();
+})();
+</script>
+
+<h2>What sliders are made of</h2>
+<p>Roundforge's slider guide lists round tube at “1.5-2" diameter, 0.120" wall” and says round tubing “is usually 0.120” thick.” It calls 0.120" wall “pretty much an industry standard.” That wall is just under 1/8" (0.125"), which is why the 1/8" rows on our charts are the closest starting points. Measure your own tube; DOM and HREW tube both come in other walls.</p>
+
+<h2>What ESAB says about MIG and TIG on tube</h2>
+<div class="tbl-wrap">
+<table>
+<tr><th>Process</th><th>ESAB's tradeoff (tube and pipe article)</th></tr>
+<tr><td>TIG (GTAW)</td><td>Precise heat control; “preferred for welding thin-wall pipes or tubes to avoid issues like burn-through or distortion.”</td></tr>
+<tr><td>MIG (GMAW)</td><td>“Faster and more efficient, making it suitable for large-volume production,” with less precise control.</td></tr>
+</table>
+</div>
+<p class="small">Source: <a href="https://esab.com/us/nam_en/esab-university/articles/tig-vs-mig-welding-in-pipe-and-tube-ami/">ESAB University, Comparing TIG vs. MIG Welding in Pipe and Tube Applications</a>, read December 1, 2026.</p>
+
+<h2>Settings for a 0.120-inch wall</h2>
+<p>Set the TIG amps for your tube wall with the <a href="tig-amps-thickness.html">TIG amps by thickness chart</a>. For MIG, dial in wire speed with the <a href="mig-wire-speed-chart.html">MIG wire speed chart</a>. Both give 1/8" mild steel as a starting point: about 120 A TIG by the rule (125 A at a full 1/8"), and 100–120 A MIG on 0.035" wire. Run test welds on scrap of the same tube before the truck.</p>
+<p>Thinner steel than tube? See <a href="mig-or-tig-sheet-metal.html">MIG or TIG for sheet metal</a>. Not sure MIG or TIG is even the right process? Compare <a href="mig-vs-tig-vs-stick-welding.html">MIG vs TIG vs stick welding</a>. Welding something thicker, like a trailer hitch? See <a href="what-size-welder-for-trailer-hitch-repair.html">what size welder for trailer hitch repair</a>.</p>
+
+<h2>Limits</h2>
+<p>This page covers mild-steel slider tube only. It gives starting points from our charts, not a procedure, and it does not quote any off-road club or sanctioning-body rule. Sliders take impacts, so if you are not sure of your welds, have them checked by an experienced fabricator.</p>
+
+<p>Compiled with AI assistance from the sources below. Spot an error? Email <!--email_off--><a href="mailto:jpanasuk@gmail.com">jpanasuk@gmail.com</a><!--/email_off-->.</p>
+<h2>Sources</h2>
+<ul>
+<li>Roundforge, “The Guide to Choosing Rock Sliders and Rocker Guards.” <a href="https://www.roundforge.com/articles/rock-sliders-and-rocker-guards/">https://www.roundforge.com/articles/rock-sliders-and-rocker-guards/</a>. Read December 1, 2026.</li>
+<li>ESAB University, “Comparing TIG vs. MIG Welding in Pipe and Tube Applications.” <a href="https://esab.com/us/nam_en/esab-university/articles/tig-vs-mig-welding-in-pipe-and-tube-ami/">https://esab.com/us/nam_en/esab-university/articles/tig-vs-mig-welding-in-pipe-and-tube-ami/</a>. Read December 1, 2026.</li>
+<li>Welding Calculator, <a href="tig-amps-thickness.html">TIG amps by material thickness</a> and <a href="mig-wire-speed-chart.html">MIG wire speed chart</a> (both cite Miller and Lincoln tables). Read December 1, 2026.</li>
+</ul>
+</main>
+<footer>Built by Jeremy Panasuk · <a href="/about.html">About &amp; how this was made</a> · <a href="/methodology.html">Methodology</a> · <a href="/privacy.html">Privacy</a> · <a href="/contact.html">Contact</a> · pages may contain affiliate links</footer>
+<script defer src="assets/app.js"></script>
+</body>
+</html>

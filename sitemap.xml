@@ -15,7 +15,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://welding-calculator.com/mig-or-tig-sheet-metal.html</loc><lastmod>2026-10-06</lastmod>
+    <loc>https://welding-calculator.com/mig-or-tig-sheet-metal.html</loc><lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -29,7 +29,7 @@
     <image:image>
       <image:loc>https://welding-calculator.com/assets/img/tig-aluminum-butt-band.svg</image:loc>
     </image:image>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -58,7 +58,7 @@
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://welding-calculator.com/topics.html</loc><lastmod>2026-10-06</lastmod>
+    <loc>https://welding-calculator.com/topics.html</loc><lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -108,7 +108,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://welding-calculator.com/what-size-welder-for-trailer-hitch-repair.html</loc><lastmod>2026-10-06</lastmod>
+    <loc>https://welding-calculator.com/what-size-welder-for-trailer-hitch-repair.html</loc><lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -239,13 +239,13 @@
   </url>
   <url>
     <loc>https://welding-calculator.com/mig-vs-tig-vs-stick-welding.html</loc>
-    <lastmod>2026-10-27</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://welding-calculator.com/mig-vs-tig-vs-flux-core.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -258,6 +258,12 @@
   <url>
     <loc>https://welding-calculator.com/mig-vs-tig-for-roll-cage.html</loc>
     <lastmod>2026-11-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://welding-calculator.com/mig-vs-tig-for-rock-sliders.html</loc>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
