@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MIG vs TIG for Beginners: Which to Learn First</title>
+<meta name="description" content="MIG or TIG for beginners? TWI says MIG is easier to learn and uses one hand, while TIG needs two hands and often a foot pedal. Compare the learning curve.">
+<link rel="canonical" href="https://welding-calculator.com/mig-vs-tig-for-beginners.html">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="shortcut icon" href="assets/favicon.ico">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://welding-calculator.com/mig-vs-tig-for-beginners.html">
+<meta property="og:title" content="MIG vs TIG for Beginners: Which to Learn First">
+<meta property="og:description" content="MIG or TIG for beginners? TWI says MIG is easier to learn and uses one hand, while TIG needs two hands and often a foot pedal. Compare the learning curve.">
+<meta property="og:image" content="https://welding-calculator.com/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="MIG vs TIG for Beginners: Which to Learn First">
+<meta name="twitter:description" content="MIG or TIG for beginners? TWI says MIG is easier to learn and uses one hand, while TIG needs two hands and often a foot pedal. Compare the learning curve.">
+<meta name="twitter:image" content="https://welding-calculator.com/assets/og-image.png">
+<link rel="stylesheet" href="assets/styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "MIG vs TIG for Beginners: Which Should You Learn First?",
+  "description": "MIG or TIG for beginners? TWI says MIG is easier to learn and uses one hand, while TIG needs two hands and often a foot pedal. Compare the learning curve.",
+  "url": "https://welding-calculator.com/mig-vs-tig-for-beginners.html",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://welding-calculator.com/mig-vs-tig-for-beginners.html"
+  },
+  "author": {
+    "@type": "Person",
+    "name": "Jeremy Panasuk",
+    "url": "https://welding-calculator.com/about.html"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "WeldingCalc",
+    "url": "https://welding-calculator.com/"
+  },
+  "datePublished": "2026-12-08",
+  "dateModified": "2026-12-08"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://welding-calculator.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "MIG vs TIG for beginners",
+      "item": "https://welding-calculator.com/mig-vs-tig-for-beginners.html"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-head">
+  <a class="brand" href="/">WeldingCalc</a>
+  <nav aria-label="Site">
+    <a href="/#calc">Calculator</a>
+    <a href="quarter-inch-steel.html">1/4&quot; steel welder</a>
+    <a href="mig-or-tig-sheet-metal.html">Sheet metal: MIG vs TIG</a>
+    <a href="best-beginner-welder.html">Beginner welder size</a>
+  </nav>
+</header>
+<main>
+<h1>MIG vs TIG for Beginners: Which Should You Learn First?</h1>
+<p class="small">Built by <a href="/about.html">Jeremy Panasuk</a>. Published December 8, 2026.</p>
+<div class="answer-box"><strong>Quick answer:</strong> MIG vs TIG for beginners: <a href="https://www.twi-global.com/technical-knowledge/faqs/mig-vs-tig-welding">TWI</a> says MIG is a better place to start learning the basics than TIG, while stick is often considered best for total beginners. TIG needs two hands, one for the torch and one for the filler rod, and often a foot pedal for amperage; MIG feeds the filler automatically, so you use one hand.</div>
+
+<h2>First-project checker</h2>
+<p>Pick what you want to weld first and whether you have welded before. The checker restates what TWI says about each process for that job. For steel it also prints this site's own starting settings: the 1-amp-per-0.001-inch TIG rule and the nearest row of our MIG wire speed chart. It does not pick a machine and names no brands.</p>
+<div class="card">
+<div class="field"><label for="bgJ">First project</label><select id="bgJ"><option value="steel" selected>Steel repair or brackets</option><option value="sheet">Thin sheet metal</option><option value="ss">Stainless steel</option><option value="al">Aluminum</option></select></div>
+<div class="field"><label for="bgP">Have you welded before?</label><select id="bgP"><option value="0" selected>No, total beginner</option><option value="1">Yes, some practice</option></select></div>
+<div class="field"><label for="bgT">Steel thickness (inches)</label><input id="bgT" type="number" min="0.01" step="0.001" value="0.125"></div>
+<div class="ans" id="bgO" aria-live="polite"></div>
+</div>
+<script>
+(function () {
+  var MIG = [
+    {t: 0.023, n: "24 ga (0.023\")", w: "0.023\"", ipm: "90–120", v: "13–14.5", a: "30–45"},
+    {t: 0.045, n: "18 ga (0.045\")", w: "0.023\"", ipm: "150–200", v: "14.5–15.5", a: "55–70"},
+    {t: 0.062, n: "16 ga (0.062\")", w: "0.030\"", ipm: "190–240", v: "15.5–17", a: "70–90"},
+    {t: 0.125, n: "1/8\" (0.125\")", w: "0.035\"", ipm: "190–230", v: "18–19", a: "100–120"},
+    {t: 0.187, n: "3/16\" (0.187\")", w: "0.035\"", ipm: "260–320", v: "19.5–21", a: "130–160"},
+    {t: 0.250, n: "1/4\" (0.250\")", w: "0.045\"", ipm: "220–280", v: "21–23", a: "160–200"}
+  ];
+  var J = document.getElementById("bgJ"), P = document.getElementById("bgP"), T = document.getElementById("bgT"), out = document.getElementById("bgO");
+  function settings(t) {
+    if (!(t > 0)) return "<p>Enter the steel thickness in inches, e.g. 0.125.</p>";
+    var s = "";
+    if (t >= 0.030 && t <= 0.125) s += "<p><strong>TIG start (steel):</strong> about " + Math.round(t * 1000) + " A (" + t + " × 1,000, derived from the site's 1-amp-per-0.001-inch rule).</p>";
+    else s += "<p><strong>TIG:</strong> " + t + "\" is outside the 0.030\" to 0.125\" range where our TIG page applies the 1-amp-per-0.001-inch rule; use the published rows on the <a href=\"tig-amps-thickness.html\">TIG amps by thickness chart</a>.</p>";
+    var b = MIG[0]; MIG.forEach(function (r) { if (Math.abs(r.t - t) < Math.abs(b.t - t)) b = r; });
+    s += "<p><strong>MIG, nearest row of our chart, " + b.n + ":</strong> " + b.w + " wire, " + b.ipm + " ipm, " + b.v + " V, about " + b.a + " A.</p>";
+    return s;
+  }
+  function u() {
+    var j = J.value, p = P.value === "1", t = parseFloat(T.value), s = "";
+    if (j === "steel") {
+      s += "<p class=\"big\">Start with MIG</p><p>TWI: “MIG is better suited for joining thicker stock,” and MIG is easier to learn, so it “is better suited to less experienced welders.”</p>" + settings(t);
+    } else if (j === "sheet") {
+      s += "<p class=\"big\">MIG to learn, TIG for control</p><p>TWI: TIG's precision makes it “ideal for joining thin materials that may be susceptible to burn through or warping,” but it is harder to learn. Miller recommends .023- or .024-inch MIG wire for most light gauge sheet metal, and says 18-gauge and thicker may take .030-inch wire.</p>" + settings(t);
+    } else {
+      var m = j === "al" ? "aluminium" : "stainless steel";
+      s += "<p class=\"big\">Expect a longer learning curve</p><p>TWI: “Experienced welders will tend to turn to TIG welding for aluminium, copper, stainless steel and other exotic metals.” It also says MIG can join aluminium, mild steel and stainless steel. This page prints no starting setting for " + m + "; use the <a href=\"tig-amps-thickness.html\">TIG amps by thickness chart</a>.</p>";
+    }
+    s += p ? "<p class=\"small\">Some practice already: TWI says TIG's advantages “depend on having an experienced welder.” TIG adds a second hand for the filler rod, often a foot pedal, and more cleaning and prep.</p>"
+           : "<p class=\"small\">Total beginner: TWI says stick “is often considered to be the best process for total beginners,” and MIG “is a better place to start learning the basics over TIG welding.”</p>";
+    T.disabled = (j === "ss" || j === "al");
+    out.innerHTML = s;
+  }
+  [J, P].forEach(function (e) { e.addEventListener("change", u); }); T.addEventListener("input", u); u();
+})();
+</script>
+
+<h2>Why beginners usually start with MIG</h2>
+<div class="tbl-wrap"><table>
+<tr><th>Point</th><th>MIG</th><th>TIG</th></tr>
+<tr><td>Hands</td><td>Filler is fed automatically through the gun, “meaning that you only need to use one hand”</td><td>Two hands: “one to move the welding torch and the other to feed the filler rod into the weld pool”</td></tr>
+<tr><td>Foot pedal</td><td>“There is no foot pedal to master”</td><td>“Often a foot pedal with which you can control the amperage”</td></tr>
+<tr><td>Prep</td><td>Welds that “require little or no cleaning and finishing”</td><td>“The metals to be joined must also be cleaned and prepared well”</td></tr>
+<tr><td>Learning</td><td>“Much easier to learn and master than TIG welding”</td><td>“Harder to learn and requires skilled practitioners”</td></tr>
+</table></div>
+<p class="small">All quotes: <a href="https://www.twi-global.com/technical-knowledge/faqs/mig-vs-tig-welding">TWI, MIG vs TIG Welding (What is the Difference between Them?)</a>, read December 8, 2026.</p>
+
+<h2>Why TIG takes longer, and where it wins</h2>
+<p>TWI calls TIG “typically seen as more difficult to master than MIG welding as it is a less automated process that requires greater precision.” In exchange it gives more control on thin material and neater welds with little finishing. For thin sheet, start from <a href="https://www.millerwelds.com/en-us/resources/knowledge-hub/automotive-welding/successfully-welding-sheet-metal-with-mig-and-tig">Miller's</a> wire advice: .023- or .024-inch wire for most light gauge work, and .030-inch from 18-gauge up.</p>
+
+<h2>Where to go next</h2>
+<p>Comparing all three processes? Read <a href="mig-vs-tig-vs-stick-welding.html">MIG vs TIG vs stick welding</a>. Picked a process? Size the machine by thickness on the <a href="best-beginner-welder.html">best beginner welder</a> page. Working on thin steel? See <a href="mig-or-tig-sheet-metal.html">MIG or TIG for sheet metal</a>.</p>
+<p>For MIG, set wire speed and voltage with the <a href="mig-wire-speed-chart.html">MIG wire speed chart</a>. For TIG, check the <a href="tig-amps-thickness.html">TIG amps by thickness chart</a>.</p>
+
+<h2>Limits</h2>
+<p>The settings above are this site's starting points from its own charts, not a procedure for your machine. Run a test bead on scrap of the same thickness. This page does not recommend a machine or a brand.</p>
+
+<p>Compiled with AI assistance from the sources below. Spot an error? Email <!--email_off--><a href="mailto:jpanasuk@gmail.com">jpanasuk@gmail.com</a><!--/email_off-->.</p>
+<h2>Sources</h2>
+<ul>
+<li>TWI, “MIG vs TIG Welding (What is the Difference between Them?)”. <a href="https://www.twi-global.com/technical-knowledge/faqs/mig-vs-tig-welding">https://www.twi-global.com/technical-knowledge/faqs/mig-vs-tig-welding</a>. Read December 8, 2026.</li>
+<li>Miller Electric, “Successfully Welding Sheet Metal with MIG and TIG”. <a href="https://www.millerwelds.com/en-us/resources/knowledge-hub/automotive-welding/successfully-welding-sheet-metal-with-mig-and-tig">https://www.millerwelds.com/en-us/resources/knowledge-hub/automotive-welding/successfully-welding-sheet-metal-with-mig-and-tig</a>. Read December 8, 2026.</li>
+</ul>
+</main>
+<footer>Built by Jeremy Panasuk · <a href="/about.html">About &amp; how this was made</a> · <a href="/methodology.html">Methodology</a> · <a href="/privacy.html">Privacy</a> · <a href="/contact.html">Contact</a> · pages may contain affiliate links</footer>
+<script defer src="assets/app.js"></script>
+</body>
+</html>
